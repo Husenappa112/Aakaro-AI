@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+dist/
+*.log
+.DS_Store
+# Never commit patient data or datasets
+data/
+datasets/
+*.db
+*.sqlite*
+.local-storage/
+*.tsbuildinfo

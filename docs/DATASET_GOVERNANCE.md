@@ -1,0 +1,2 @@
+# Dataset Governance
+No dataset is supplied yet; no training occurs automatically. Before use, assess: owner, source, format, count, modalities (photos, intraoral X-rays, OPG are separate), quality, labels and provenance, annotation method, duplicates, missing data, consent, de-identification, permitted use, biases. Prevent patient-level leakage across splits. Do not train on data that is not authorised for training.
